@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nifty-agnesi-ec7039f7ef-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: nifty-agnesi-ec7039f7ef
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
